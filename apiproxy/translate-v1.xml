@@ -1,0 +1,27 @@
+<APIProxy revision="6" name="translate-v1">
+    <DisplayName></DisplayName>
+    <Description>QUICK GCP LAB is ROCK</Description>
+    <CreatedAt>1732886206847</CreatedAt>
+    <LastModifiedAt>1732886206847</LastModifiedAt>
+    <BasePaths>/translate/v1</BasePaths>
+    <Policies>
+        <Policy>AM-BuildTranslateRequest</Policy>
+        <Policy>AM-BuildTranslateResponse</Policy>
+        <Policy>AM-BuildLanguagesRequest</Policy>
+        <Policy>JS-BuildLanguagesResponse</Policy>
+        <Policy>Q-EnforceQuota</Policy>
+        <Policy>VA-VerifyKey</Policy>
+        <Policy>ML-LogTranslation</Policy>
+        <Policy>AM-BuildErrorResponse</Policy>
+    </Policies>
+    <ProxyEndpoints>
+        <ProxyEndpoint>default</ProxyEndpoint>
+    </ProxyEndpoints>
+    <Resources>
+        <Resource>properties://language.properties</Resource>
+        <Resource>jsc://buildLanguagesResponse.js</Resource>
+    </Resources>
+    <TargetEndpoints>
+        <TargetEndpoint>default</TargetEndpoint>
+    </TargetEndpoints>
+</APIProxy>

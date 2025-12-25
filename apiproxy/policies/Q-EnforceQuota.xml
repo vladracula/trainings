@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Quota name="Q-EnforceQuota" type="calendar">
+    <UseQuotaConfigInAPIProduct stepName="VA-VerifyKey">
+        <DefaultConfig>
+            <Allow>5</Allow>
+            <Interval>1</Interval>
+            <TimeUnit>hour</TimeUnit>
+        </DefaultConfig>
+    </UseQuotaConfigInAPIProduct>
+    <StartTime>2022-01-01 00:00:00</StartTime>
+</Quota>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AssignMessage name="AM-BuildTranslateRequest">
+    <AssignVariable>
+        <Name>text</Name>
+        <Template>{jsonPath($.text,request.content)}</Template>
+    </AssignVariable>
+    <AssignVariable>
+        <Name>language</Name>
+        <Template>{firstnonnull(request.queryparam.lang,propertyset.language.output)}</Template>
+    </AssignVariable>
+    <Set>
+        <Payload>{ "q": "{text}", "target": "{language}" }</Payload>
+    </Set>
+    <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+    <AssignTo createNew="false" transport="http" type="request"/>
+</AssignMessage>
